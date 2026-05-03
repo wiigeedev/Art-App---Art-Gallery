@@ -47,7 +47,7 @@ body {
     z-index: 1000;
 }
 
-#exhibit.navbar{
+#exhibit.navbar {
     position: fixed;
     top: 0;
     left: 0;
@@ -183,10 +183,20 @@ body {
     align-items: center;
     position: relative;
     scroll-snap-align: start;
+    /* Bright warm vignette to blend backgrounds into the continuous wall color */
+    box-shadow:
+        inset 5vw 0 10vw -3vw var(--wall-color),
+        inset -5vw 0 10vw -3vw var(--wall-color);
 }
 
 .work-1.gallery-room {
     background-image: url('img/national_artist/1-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-1-gamaba.gallery-room {
+    background-image: url('img/gamaba/1-1.jpg');
     background-size: cover;
     background-position: center;
 }
@@ -197,14 +207,167 @@ body {
     background-position: center;
 }
 
+.work-2-gamaba.gallery-room {
+    background-image: url('img/gamaba/1-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
 .work-3.gallery-room {
     background-image: url('img/national_artist/3-1.png');
     background-size: cover;
     background-position: center;
 }
 
+.work-3-gamaba.gallery-room {
+    background-image: url('img/gamaba/3-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
 .work-4.gallery-room {
     background-image: url('img/national_artist/4-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-4-gamaba.gallery-room {
+    background-image: url('img/gamaba/3-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-5.gallery-room {
+    background-image: url('img/national_artist/5-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-5-gamaba.gallery-room {
+    background-image: url('img/gamaba/5-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-6.gallery-room {
+    background-image: url('img/national_artist/6-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-6-gamaba.gallery-room {
+    background-image: url('img/gamaba/5-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-7.gallery-room {
+    background-image: url('img/national_artist/7-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-8.gallery-room {
+    background-image: url('img/national_artist/8-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-7-gamaba.gallery-room,
+.work-8-gamaba.gallery-room {
+    background-image: url('img/gamaba/7-1.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.work-9.gallery-room {
+    background-image: url('img/national_artist/9-1.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-10.gallery-room {
+    background-image: url('img/national_artist/10-1.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-11.gallery-room {
+    background-image: url('img/national_artist/11-1.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-12.gallery-room {
+    background-image: url('img/national_artist/12-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-13.gallery-room {
+    background-image: url('img/national_artist/13-1.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-14.gallery-room {
+    background-image: url('img/national_artist/14-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.work-15.gallery-room {
+    background-image: url('img/national_artist/15-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-16.gallery-room {
+    background-image: url('img/national_artist/16-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-17.gallery-room {
+    background-image: url('img/national_artist/17-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-11-gamaba.gallery-room {
+    background-image: url('img/gamaba/11-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-12-gamaba.gallery-room {
+    background-image: url('img/gamaba/12-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-18.gallery-room {
+    background-image: url('img/national_artist/18-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-19.gallery-room {
+    background-image: url('img/national_artist/19-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-20.gallery-room {
+    background-image: url('img/national_artist/20-1.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.work-21.gallery-room {
+    background-image: url('img/national_artist/21-1.png');
     background-size: cover;
     background-position: center;
 }
@@ -253,6 +416,10 @@ body {
     border-top: 18px solid #170d06;
     pointer-events: none;
     z-index: 1;
+    /* Blend the floor edges with the base floor color to remove cuts */
+    box-shadow:
+        inset 5vw 0 10vw -3vw var(--floor-color),
+        inset -5vw 0 10vw -3vw var(--floor-color);
 }
 
 .wall {
@@ -272,13 +439,22 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* Smooth float/hover effect */
-    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    /* Initial state for fade-in animation */
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+    /* Transition for both initial fade-in and hover */
+    transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-.art-piece:hover {
+.gallery-room.in-view .art-piece {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.gallery-room.in-view .art-piece:hover {
     transform: scale(1.03) translateY(-5px);
 }
+
 .art-description {
     margin-top: 20px;
     color: var(--text-secondary);
@@ -296,6 +472,7 @@ body {
         0 40px 80px -10px rgba(0, 0, 0, 0.8),
         0 10px 30px rgba(0, 0, 0, 0.6),
         inset 0 0 5px rgba(255, 255, 255, 0.1);
+    transform-style: preserve-3d;
 }
 
 .matboard {
@@ -316,6 +493,8 @@ body {
         0 3px 8px rgba(0, 0, 0, 0.4);
     background-size: cover;
     background-position: center;
+    object-fit: cover;
+    object-position: center;
     position: relative;
     border-radius: 2px;
 }
@@ -337,15 +516,40 @@ body {
     pointer-events: none;
 }
 
-.txt{
+.txt {
     font-size: 5rem;
     font-family: 'Cinzel', serif;
+    flex: 1;
 }
-.txt.left{
+
+.txt.left {
     margin-right: 2vh;
+    text-align: right;
+    /* Initial state for fade-in animation */
+    opacity: 0;
+    transform: translateX(-50px);
+    translate: var(--parallax, 0px) 0;
+    transition: opacity 1s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
-.txt.right{
+
+.gallery-room.in-view .txt.left {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.txt.right {
     margin-left: 2vh;
+    text-align: left;
+    /* Initial state for fade-in animation */
+    opacity: 0;
+    transform: translateX(50px);
+    translate: var(--parallax, 0px) 0;
+    transition: opacity 1s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.gallery-room.in-view .txt.right {
+    opacity: 1;
+    transform: translateX(0);
 }
 
 /* Different aspect ratios for variety */
@@ -419,26 +623,29 @@ body {
    Art Info
    ================================== */
 .art-info-hidden {
-    display: none; 
+    display: none;
 }
+
 .art-info-hidden.show {
-    display: flex; 
+    display: flex;
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: 999; 
-    
-    background-color: rgba(0, 0, 0, 0.85); 
-    backdrop-filter: blur(5px); 
-    
+    z-index: 999;
+
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(5px);
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     color: white;
 }
+
+
 
 
 /* ==================================
@@ -517,6 +724,7 @@ body {
     max-width: 1000px;
     width: 100%;
 }
+
 .hero-text {
     background: rgba(0, 0, 0, 0.6);
     padding: 1rem;
@@ -702,6 +910,8 @@ body {
             transparent 70%);
     mix-blend-mode: screen;
     /* Additive lighting like a real spotlight */
+    transform: translate(calc(var(--mouseX, 0) * 60px), calc(var(--mouseY, 0) * 30px));
+    transition: transform 0.1s ease-out;
 }
 
 /* The Conical Light Beam */
